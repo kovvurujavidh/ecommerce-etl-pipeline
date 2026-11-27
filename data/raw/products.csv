@@ -1,0 +1,499 @@
+product_id,product_name,category,unit_price,cost_price
+P0001,Smart Watch 1,Electronics,8900.00,4791.00
+P0002,Wireless Earbuds 2,Electronics,2200.00,1129.00
+P0003,Webcam 3,Electronics,9500.00,5567.00
+P0004,Webcam 4,Electronics,4000.00,2855.00
+P0005,Noise-Cancelling Headphones 5,Electronics,6000.00,4370.00
+P0006,Smart Watch 6,electronics,1200.00,540.00
+P0007,Wireless Earbuds 7,Electronics,8600.00,6720.00
+P0008,Wireless Earbuds 8,Electronics,3900.00,2530.00
+P0009,Power Bank 9,Electronics,3700.00,2501.00
+P0010,Mechanical Keyboard 10,Electronics,3800.00,2082.00
+P0011,Wireless Earbuds 11,Electronics,400.00,197.00
+P0012,Power Bank 12,Electronics,9300.00,7073.00
+P0013,Smart Watch 13,Electronics,6400.00,5013.00
+P0014,Wireless Earbuds 14,Electronics,9300.00,4753.00
+P0015,Bluetooth Speaker 15,Electronics,2400.00,1811.00
+P0016,USB-C Cable 16,Electronics,7100.00,4387.00
+P0017,Power Bank 17,Electronics,4000.00,2328.00
+P0018,Wireless Earbuds 18,Electronics,8300.00,4933.00
+P0019,Wireless Earbuds 19,Electronics,500.00,236.00
+P0020,USB-C Cable 20,Electronics,7200.00,3751.00
+P0021,USB-C Cable 21,electronics,2800.00,2115.00
+P0022,Smart Watch 22,Electronics,8100.00,6468.00
+P0023,Wireless Earbuds 23,Electronics,8400.00,5060.00
+P0024,Noise-Cancelling Headphones 24,Electronics,7200.00,5111.00
+P0025,USB-C Cable 25,Electronics,6000.00,3658.00
+P0026,Noise-Cancelling Headphones 26,Electronics,3800.00,2909.00
+P0027,Power Bank 27,Electronics,6400.00,3792.00
+P0028,Mechanical Keyboard 28,Electronics,9800.00,7042.00
+P0029,Power Bank 29,Electronics,7500.00,4673.00
+P0030,Mechanical Keyboard 30,Electronics,4400.00,2907.00
+P0031,Power Bank 31,Electronics,3600.00,2208.00
+P0032,Power Bank 32,Electronics,3500.00,2700.00
+P0033,Power Bank 33,Electronics,5400.00,4003.00
+P0034,Power Bank 34,Electronics,5800.00,4594.00
+P0035,Smart Watch 35,Electronics,4000.00,2953.00
+P0036,Bluetooth Speaker 36,Electronics,5500.00,3475.00
+P0037,Wireless Earbuds 37,Electronics,5500.00,4289.00
+P0038,Smart Watch 38,Electronics,7900.00,4908.00
+P0039,Webcam 39,Electronics,8000.00,5136.00
+P0040,Mechanical Keyboard 40,Electronics,8200.00,4319.00
+P0041,Webcam 41,Electronics,6900.00,5491.00
+P0042,Smart Watch 42,Electronics,4600.00,3413.00
+P0043,Smart Watch 43,Electronics,8900.00,7024.00
+P0044,Bluetooth Speaker 44,Electronics,9200.00,6378.00
+P0045,USB-C Cable 45,Electronics,4100.00,3029.00
+P0046,Bluetooth Speaker 46,Electronics,2000.00,911.00
+P0047,USB-C Cable 47,Electronics,1900.00,1371.00
+P0048,Bluetooth Speaker 48,electronics,4600.00,2262.00
+P0049,Webcam 49,Electronics,200.00,132.00
+P0050,Webcam 50,Electronics,2200.00,1320.00
+P0051,Noise-Cancelling Headphones 51,Electronics,6000.00,4126.00
+P0052,Wireless Earbuds 52,Electronics,3600.00,1942.00
+P0053,Noise-Cancelling Headphones 53,Electronics,3900.00,2491.00
+P0054,Bluetooth Speaker 54,Electronics,5900.00,4474.00
+P0055,Noise-Cancelling Headphones 55,Electronics,3900.00,3069.00
+P0056,Bluetooth Speaker 56,Electronics,5500.00,2635.00
+P0057,Bluetooth Speaker 57,Electronics,7500.00,4009.00
+P0058,Noise-Cancelling Headphones 58,electronics,3200.00,2310.00
+P0059,Noise-Cancelling Headphones 59,Electronics,4200.00,1905.00
+P0060,Power Bank 60,Electronics,6800.00,3127.00
+P0061,Noise-Cancelling Headphones 61,electronics,1900.00,1038.00
+P0062,Mechanical Keyboard 62,Electronics,5400.00,3799.00
+P0063,USB-C Cable 63,Electronics,7000.00,4353.00
+P0064,Noise-Cancelling Headphones 64,Electronics,1700.00,938.00
+P0065,Webcam 65,Electronics,6900.00,5444.00
+P0066,Bluetooth Speaker 66,Electronics,4900.00,2215.00
+P0067,Power Bank 67,Electronics,500.00,257.00
+P0068,Webcam 68,Electronics,5900.00,3674.00
+P0069,Noise-Cancelling Headphones 69,Electronics,9500.00,4661.00
+P0070,Power Bank 70,Electronics,7400.00,5782.00
+P0071,Wireless Earbuds 71,Electronics,3700.00,2570.00
+P0072,Wireless Earbuds 72,Electronics,9000.00,5210.00
+P0073,Bluetooth Speaker 73,Electronics,400.00,241.00
+P0074,Mechanical Keyboard 74,electronics,1000.00,757.00
+P0075,Webcam 75,Electronics,5100.00,2729.00
+P0076,Power Bank 76,Electronics,1700.00,1104.00
+P0077,Smart Watch 77,Electronics,10000.00,5807.00
+P0078,USB-C Cable 78,Electronics,9700.00,6593.00
+P0079,Mechanical Keyboard 79,Electronics,500.00,260.00
+P0080,USB-C Cable 80,Electronics,7000.00,3177.00
+P0081,Wireless Earbuds 81,Electronics,200.00,127.00
+P0082,USB-C Cable 82,Electronics,200.00,152.00
+P0083,Power Bank 83,Electronics,2500.00,1545.00
+P0084,Sneakers 84,Clothing,4800.00,2964.00
+P0085,Denim Jeans 85,Clothing,5600.00,3749.00
+P0086,Denim Jeans 86,Clothing,1400.00,880.00
+P0087,Denim Jeans 87,Clothing,9900.00,4707.00
+P0088,Hoodie 88,Clothing,7600.00,5654.00
+P0089,Windbreaker Jacket 89,Clothing,8300.00,4916.00
+P0090,Summer Dress 90,clothing,3300.00,1941.00
+P0091,Sneakers 91,Clothing,9300.00,5457.00
+P0092,Sneakers 92,Clothing,1400.00,931.00
+P0093,Summer Dress 93,Clothing,7600.00,3838.00
+P0094,Chino Shorts 94,Clothing,800.00,528.00
+P0095,Summer Dress 95,clothing,900.00,686.00
+P0096,Hoodie 96,Clothing,500.00,274.00
+P0097,Chino Shorts 97,Clothing,8100.00,6245.00
+P0098,Chino Shorts 98,Clothing,6100.00,4708.00
+P0099,Wool Scarf 99,Clothing,3900.00,2944.00
+P0100,Hoodie 100,Clothing,1000.00,621.00
+P0101,Windbreaker Jacket 101,Clothing,6200.00,2927.00
+P0102,Chino Shorts 102,Clothing,8800.00,5791.00
+P0103,Sneakers 103,Clothing,9100.00,6984.00
+P0104,Sneakers 104,Clothing,3100.00,2291.00
+P0105,Summer Dress 105,Clothing,6000.00,4106.00
+P0106,Sneakers 106,Clothing,8900.00,4439.00
+P0107,Chino Shorts 107,Clothing,6900.00,4826.00
+P0108,Windbreaker Jacket 108,Clothing,4700.00,2971.00
+P0109,Denim Jeans 109,Clothing,8800.00,5927.00
+P0110,Sneakers 110,Clothing,6400.00,3636.00
+P0111,Wool Scarf 111,Clothing,4000.00,2804.00
+P0112,Wool Scarf 112,Clothing,1500.00,993.00
+P0113,Chino Shorts 113,Clothing,3800.00,2442.00
+P0114,Summer Dress 114,clothing,2000.00,1554.00
+P0115,Wool Scarf 115,Clothing,9900.00,6477.00
+P0116,Chino Shorts 116,Clothing,4300.00,2335.00
+P0117,Summer Dress 117,Clothing,4900.00,2390.00
+P0118,Summer Dress 118,Clothing,1300.00,667.00
+P0119,Windbreaker Jacket 119,Clothing,9900.00,4597.00
+P0120,Denim Jeans 120,Clothing,5500.00,2992.00
+P0121,Denim Jeans 121,Clothing,6900.00,3600.00
+P0122,Cotton T-Shirt 122,clothing,3400.00,2273.00
+P0123,Chino Shorts 123,Clothing,2500.00,1318.00
+P0124,Chino Shorts 124,Clothing,3600.00,1918.00
+P0125,Cotton T-Shirt 125,Clothing,3200.00,1686.00
+P0126,Summer Dress 126,Clothing,6200.00,4861.00
+P0127,Denim Jeans 127,Clothing,6200.00,4904.00
+P0128,Wool Scarf 128,Clothing,2500.00,1481.00
+P0129,Sneakers 129,Clothing,1700.00,868.00
+P0130,Sneakers 130,Clothing,100.00,68.00
+P0131,Summer Dress 131,Clothing,6000.00,3512.00
+P0132,Sneakers 132,Clothing,8500.00,5040.00
+P0133,Wool Scarf 133,Clothing,7400.00,4326.00
+P0134,Summer Dress 134,clothing,7700.00,4018.00
+P0135,Wool Scarf 135,Clothing,8800.00,5014.00
+P0136,Cotton T-Shirt 136,Clothing,6200.00,4609.00
+P0137,Sneakers 137,Clothing,7100.00,4688.00
+P0138,Summer Dress 138,Clothing,4100.00,2158.00
+P0139,Windbreaker Jacket 139,Clothing,2600.00,1435.00
+P0140,Sneakers 140,Clothing,8800.00,6919.00
+P0141,Sneakers 141,Clothing,700.00,490.00
+P0142,Cotton T-Shirt 142,Clothing,3500.00,2042.00
+P0143,Wool Scarf 143,Clothing,4500.00,2693.00
+P0144,Summer Dress 144,Clothing,2400.00,1388.00
+P0145,Chino Shorts 145,Clothing,1800.00,1348.00
+P0146,Sneakers 146,Clothing,9800.00,5660.00
+P0147,Sneakers 147,Clothing,9200.00,4437.00
+P0148,Cotton T-Shirt 148,Clothing,5300.00,2858.00
+P0149,Hoodie 149,Clothing,8600.00,4708.00
+P0150,Hoodie 150,Clothing,3200.00,2023.00
+P0151,Sneakers 151,Clothing,6200.00,4033.00
+P0152,Hoodie 152,Clothing,4800.00,2871.00
+P0153,Hoodie 153,Clothing,8100.00,4199.00
+P0154,Denim Jeans 154,clothing,1100.00,810.00
+P0155,Hoodie 155,Clothing,7800.00,5021.00
+P0156,Windbreaker Jacket 156,Clothing,1600.00,1242.00
+P0157,Sneakers 157,Clothing,3300.00,1683.00
+P0158,Chino Shorts 158,Clothing,300.00,188.00
+P0159,Cotton T-Shirt 159,Clothing,1800.00,1106.00
+P0160,Hoodie 160,Clothing,6100.00,3529.00
+P0161,Chino Shorts 161,Clothing,4600.00,3213.00
+P0162,Sneakers 162,Clothing,6100.00,2835.00
+P0163,Summer Dress 163,Clothing,2900.00,1842.00
+P0164,Wool Scarf 164,Clothing,4000.00,2558.00
+P0165,Summer Dress 165,Clothing,4700.00,3180.00
+P0166,Windbreaker Jacket 166,Clothing,5800.00,4310.00
+P0167,LED Desk Lamp 167,Home & Kitchen,5300.00,3141.00
+P0168,Memory Foam Pillow 168,Home & Kitchen,1300.00,602.00
+P0169,Stainless Steel Bottle 169,Home & Kitchen,3700.00,2051.00
+P0170,Memory Foam Pillow 170,Home & Kitchen,3900.00,2164.00
+P0171,Stainless Steel Bottle 171,Home & Kitchen,2100.00,957.00
+P0172,LED Desk Lamp 172,Home & Kitchen,7500.00,4556.00
+P0173,Memory Foam Pillow 173,Home & Kitchen,7500.00,5079.00
+P0174,Storage Box Set 174,Home & Kitchen,1500.00,1148.00
+P0175,LED Desk Lamp 175,Home & Kitchen,4100.00,2868.00
+P0176,Storage Box Set 176,Home & Kitchen,4700.00,2799.00
+P0177,Stainless Steel Bottle 177,Home & Kitchen,1500.00,1011.00
+P0178,Stainless Steel Bottle 178,Home & Kitchen,600.00,368.00
+P0179,LED Desk Lamp 179,Home & Kitchen,8700.00,4153.00
+P0180,Storage Box Set 180,Home & Kitchen,5200.00,3208.00
+P0181,Rice Cooker 181,Home & Kitchen,800.00,453.00
+P0182,Storage Box Set 182,Home & Kitchen,1700.00,1355.00
+P0183,Non-Stick Pan 183,Home & Kitchen,5700.00,2684.00
+P0184,Memory Foam Pillow 184,Home & Kitchen,5300.00,2430.00
+P0185,LED Desk Lamp 185,Home & Kitchen,6200.00,3543.00
+P0186,Storage Box Set 186,Home & Kitchen,600.00,379.00
+P0187,Stainless Steel Bottle 187,Home & Kitchen,7600.00,4573.00
+P0188,Memory Foam Pillow 188,home & kitchen,7800.00,5499.00
+P0189,Memory Foam Pillow 189,Home & Kitchen,10000.00,5037.00
+P0190,Rice Cooker 190,Home & Kitchen,6600.00,3986.00
+P0191,Chef Knife 191,Home & Kitchen,1500.00,1075.00
+P0192,Non-Stick Pan 192,Home & Kitchen,3900.00,2293.00
+P0193,Stainless Steel Bottle 193,home & kitchen,200.00,99.00
+P0194,LED Desk Lamp 194,Home & Kitchen,4200.00,3104.00
+P0195,Non-Stick Pan 195,Home & Kitchen,5700.00,4541.00
+P0196,Non-Stick Pan 196,home & kitchen,800.00,600.00
+P0197,Storage Box Set 197,Home & Kitchen,7900.00,4161.00
+P0198,Non-Stick Pan 198,Home & Kitchen,5000.00,2390.00
+P0199,LED Desk Lamp 199,Home & Kitchen,3500.00,2467.00
+P0200,Storage Box Set 200,Home & Kitchen,9600.00,5187.00
+P0201,Memory Foam Pillow 201,Home & Kitchen,9000.00,6388.00
+P0202,Chef Knife 202,Home & Kitchen,5300.00,3624.00
+P0203,Rice Cooker 203,Home & Kitchen,5200.00,2848.00
+P0204,Memory Foam Pillow 204,Home & Kitchen,2500.00,1838.00
+P0205,LED Desk Lamp 205,Home & Kitchen,3300.00,2073.00
+P0206,LED Desk Lamp 206,Home & Kitchen,9900.00,4633.00
+P0207,Memory Foam Pillow 207,Home & Kitchen,8600.00,4191.00
+P0208,Non-Stick Pan 208,Home & Kitchen,8500.00,4476.00
+P0209,Non-Stick Pan 209,Home & Kitchen,1600.00,775.00
+P0210,Memory Foam Pillow 210,Home & Kitchen,4200.00,2478.00
+P0211,Memory Foam Pillow 211,Home & Kitchen,900.00,456.00
+P0212,LED Desk Lamp 212,Home & Kitchen,6700.00,4832.00
+P0213,Stainless Steel Bottle 213,Home & Kitchen,8200.00,4132.00
+P0214,LED Desk Lamp 214,Home & Kitchen,3400.00,1971.00
+P0215,Storage Box Set 215,Home & Kitchen,8800.00,5475.00
+P0216,LED Desk Lamp 216,Home & Kitchen,4100.00,3064.00
+P0217,Storage Box Set 217,Home & Kitchen,8100.00,4598.00
+P0218,Memory Foam Pillow 218,Home & Kitchen,3800.00,1820.00
+P0219,Stainless Steel Bottle 219,Home & Kitchen,7400.00,3719.00
+P0220,LED Desk Lamp 220,Home & Kitchen,1000.00,790.00
+P0221,Rice Cooker 221,Home & Kitchen,1600.00,749.00
+P0222,LED Desk Lamp 222,Home & Kitchen,1400.00,1112.00
+P0223,Storage Box Set 223,Home & Kitchen,9200.00,6394.00
+P0224,Chef Knife 224,Home & Kitchen,500.00,381.00
+P0225,Storage Box Set 225,Home & Kitchen,10000.00,4788.00
+P0226,Stainless Steel Bottle 226,Home & Kitchen,8200.00,4242.00
+P0227,Non-Stick Pan 227,Home & Kitchen,8300.00,5159.00
+P0228,Storage Box Set 228,Home & Kitchen,6200.00,3932.00
+P0229,Rice Cooker 229,Home & Kitchen,1500.00,918.00
+P0230,Rice Cooker 230,Home & Kitchen,6500.00,4517.00
+P0231,Stainless Steel Bottle 231,Home & Kitchen,2300.00,1263.00
+P0232,LED Desk Lamp 232,Home & Kitchen,6700.00,4645.00
+P0233,Rice Cooker 233,Home & Kitchen,9500.00,5294.00
+P0234,Chef Knife 234,Home & Kitchen,4100.00,3003.00
+P0235,Non-Stick Pan 235,Home & Kitchen,8500.00,5807.00
+P0236,Non-Stick Pan 236,Home & Kitchen,1600.00,807.00
+P0237,Stainless Steel Bottle 237,home & kitchen,8800.00,4415.00
+P0238,LED Desk Lamp 238,Home & Kitchen,7300.00,4007.00
+P0239,Storage Box Set 239,Home & Kitchen,5800.00,4069.00
+P0240,LED Desk Lamp 240,Home & Kitchen,9300.00,6360.00
+P0241,Chef Knife 241,Home & Kitchen,5900.00,4591.00
+P0242,Non-Stick Pan 242,Home & Kitchen,6600.00,3811.00
+P0243,LED Desk Lamp 243,Home & Kitchen,800.00,369.00
+P0244,Rice Cooker 244,Home & Kitchen,4000.00,2938.00
+P0245,LED Desk Lamp 245,Home & Kitchen,4000.00,2793.00
+P0246,Storage Box Set 246,Home & Kitchen,8200.00,5829.00
+P0247,Chef Knife 247,Home & Kitchen,3200.00,2465.00
+P0248,Memory Foam Pillow 248,Home & Kitchen,1900.00,1433.00
+P0249,Non-Stick Pan 249,Home & Kitchen,4200.00,2606.00
+P0250,Badminton Racket 250,Sports,8900.00,4753.00
+P0251,Running Shoes 251,Sports,2800.00,1458.00
+P0252,Dumbbell Set 252,Sports,7700.00,5167.00
+P0253,Skipping Rope 253,Sports,6200.00,3522.00
+P0254,Yoga Mat 254,Sports,8300.00,5191.00
+P0255,Dumbbell Set 255,Sports,6800.00,5102.00
+P0256,Skipping Rope 256,Sports,5400.00,4111.00
+P0257,Running Shoes 257,Sports,6200.00,3734.00
+P0258,Skipping Rope 258,Sports,4600.00,3228.00
+P0259,Running Shoes 259,Sports,10000.00,6098.00
+P0260,Badminton Racket 260,Sports,4100.00,2745.00
+P0261,Football 261,sports,8300.00,4947.00
+P0262,Cricket Bat 262,Sports,6100.00,3238.00
+P0263,Badminton Racket 263,Sports,2300.00,1248.00
+P0264,Skipping Rope 264,Sports,8200.00,5608.00
+P0265,Running Shoes 265,Sports,2700.00,1717.00
+P0266,Yoga Mat 266,Sports,8200.00,4376.00
+P0267,Yoga Mat 267,Sports,9600.00,7016.00
+P0268,Badminton Racket 268,Sports,9000.00,7011.00
+P0269,Yoga Mat 269,Sports,9500.00,6917.00
+P0270,Skipping Rope 270,Sports,7700.00,5253.00
+P0271,Cricket Bat 271,Sports,2200.00,1499.00
+P0272,Badminton Racket 272,Sports,8600.00,6656.00
+P0273,Cricket Bat 273,Sports,3400.00,2179.00
+P0274,Dumbbell Set 274,sports,4400.00,2486.00
+P0275,Dumbbell Set 275,Sports,300.00,149.00
+P0276,Skipping Rope 276,Sports,1800.00,994.00
+P0277,Badminton Racket 277,Sports,9100.00,4745.00
+P0278,Dumbbell Set 278,Sports,7700.00,4243.00
+P0279,Running Shoes 279,Sports,6400.00,3051.00
+P0280,Dumbbell Set 280,Sports,8500.00,3835.00
+P0281,Dumbbell Set 281,sports,7700.00,5509.00
+P0282,Badminton Racket 282,Sports,1200.00,730.00
+P0283,Yoga Mat 283,Sports,8400.00,5352.00
+P0284,Running Shoes 284,Sports,6700.00,3668.00
+P0285,Yoga Mat 285,Sports,1000.00,512.00
+P0286,Football 286,Sports,9500.00,6687.00
+P0287,Running Shoes 287,Sports,8000.00,3842.00
+P0288,Yoga Mat 288,Sports,3500.00,2215.00
+P0289,Skipping Rope 289,Sports,4800.00,3714.00
+P0290,Skipping Rope 290,Sports,3500.00,2052.00
+P0291,Football 291,Sports,8100.00,5845.00
+P0292,Cricket Bat 292,Sports,2000.00,1346.00
+P0293,Football 293,Sports,7000.00,5542.00
+P0294,Skipping Rope 294,Sports,6600.00,5079.00
+P0295,Cricket Bat 295,Sports,4600.00,2589.00
+P0296,Badminton Racket 296,Sports,500.00,304.00
+P0297,Yoga Mat 297,Sports,300.00,205.00
+P0298,Badminton Racket 298,Sports,4200.00,3121.00
+P0299,Badminton Racket 299,Sports,900.00,671.00
+P0300,Running Shoes 300,Sports,7700.00,5063.00
+P0301,Cricket Bat 301,Sports,10000.00,7041.00
+P0302,Badminton Racket 302,Sports,8100.00,5874.00
+P0303,Skipping Rope 303,Sports,3200.00,2361.00
+P0304,Badminton Racket 304,sports,1200.00,934.00
+P0305,Skipping Rope 305,Sports,1500.00,811.00
+P0306,Cricket Bat 306,Sports,2900.00,2167.00
+P0307,Yoga Mat 307,Sports,3700.00,2310.00
+P0308,Skipping Rope 308,Sports,300.00,238.00
+P0309,Badminton Racket 309,Sports,1000.00,498.00
+P0310,Running Shoes 310,Sports,8500.00,4904.00
+P0311,Yoga Mat 311,Sports,7700.00,4323.00
+P0312,Yoga Mat 312,Sports,2200.00,1606.00
+P0313,Dumbbell Set 313,sports,3200.00,2292.00
+P0314,Football 314,Sports,8600.00,6313.00
+P0315,Running Shoes 315,Sports,8700.00,5578.00
+P0316,Running Shoes 316,Sports,1100.00,650.00
+P0317,Yoga Mat 317,Sports,8800.00,4246.00
+P0318,Badminton Racket 318,Sports,600.00,284.00
+P0319,Running Shoes 319,sports,8900.00,4137.00
+P0320,Football 320,Sports,5500.00,2984.00
+P0321,Running Shoes 321,Sports,9000.00,4830.00
+P0322,Badminton Racket 322,Sports,6500.00,4220.00
+P0323,Football 323,Sports,8100.00,4978.00
+P0324,Skipping Rope 324,Sports,1800.00,1413.00
+P0325,Football 325,Sports,2500.00,1482.00
+P0326,Skipping Rope 326,Sports,2800.00,2039.00
+P0327,Football 327,Sports,5000.00,2666.00
+P0328,Cricket Bat 328,Sports,6700.00,3466.00
+P0329,Running Shoes 329,Sports,1400.00,1107.00
+P0330,Cricket Bat 330,Sports,2900.00,1558.00
+P0331,Football 331,Sports,7100.00,3829.00
+P0332,Running Shoes 332,Sports,9800.00,5801.00
+P0333,The Lean Startup 333,Books,6900.00,4498.00
+P0334,The Psychology of Money 334,Books,1300.00,890.00
+P0335,The Lean Startup 335,Books,2400.00,1290.00
+P0336,Atomic Habits 336,Books,6900.00,3426.00
+P0337,The Lean Startup 337,Books,1200.00,541.00
+P0338,The Lean Startup 338,Books,8300.00,3775.00
+P0339,Atomic Habits 339,Books,4500.00,2257.00
+P0340,Rich Dad Poor Dad 340,Books,8700.00,4905.00
+P0341,Thinking Fast and Slow 341,Books,5200.00,2841.00
+P0342,Rich Dad Poor Dad 342,Books,6400.00,3343.00
+P0343,Deep Work 343,Books,6700.00,5235.00
+P0344,The Lean Startup 344,Books,9500.00,5730.00
+P0345,Deep Work 345,books,4700.00,2216.00
+P0346,The Psychology of Money 346,books,4600.00,2535.00
+P0347,Thinking Fast and Slow 347,Books,2900.00,1593.00
+P0348,The Lean Startup 348,Books,200.00,145.00
+P0349,Atomic Habits 349,books,4600.00,2558.00
+P0350,The Lean Startup 350,Books,6900.00,3771.00
+P0351,Thinking Fast and Slow 351,Books,2800.00,1731.00
+P0352,Thinking Fast and Slow 352,Books,300.00,160.00
+P0353,Thinking Fast and Slow 353,Books,9900.00,6367.00
+P0354,Rich Dad Poor Dad 354,Books,1200.00,843.00
+P0355,Atomic Habits 355,Books,1100.00,827.00
+P0356,Atomic Habits 356,Books,7500.00,3428.00
+P0357,Atomic Habits 357,Books,1200.00,917.00
+P0358,Deep Work 358,Books,7600.00,5198.00
+P0359,Atomic Habits 359,Books,5800.00,4487.00
+P0360,The Lean Startup 360,Books,9800.00,4422.00
+P0361,Atomic Habits 361,Books,6900.00,4443.00
+P0362,Atomic Habits 362,Books,4900.00,2526.00
+P0363,Rich Dad Poor Dad 363,Books,7700.00,4142.00
+P0364,The Psychology of Money 364,Books,2100.00,1240.00
+P0365,The Psychology of Money 365,Books,5700.00,3277.00
+P0366,Thinking Fast and Slow 366,Books,2000.00,1071.00
+P0367,Atomic Habits 367,Books,3600.00,2576.00
+P0368,Atomic Habits 368,Books,2400.00,1884.00
+P0369,Atomic Habits 369,Books,1100.00,840.00
+P0370,The Lean Startup 370,Books,500.00,307.00
+P0371,Atomic Habits 371,Books,800.00,551.00
+P0372,Atomic Habits 372,Books,1400.00,992.00
+P0373,The Lean Startup 373,Books,500.00,227.00
+P0374,Atomic Habits 374,Books,9900.00,6683.00
+P0375,Thinking Fast and Slow 375,Books,1000.00,773.00
+P0376,Atomic Habits 376,Books,8100.00,5888.00
+P0377,Atomic Habits 377,Books,9400.00,5024.00
+P0378,Thinking Fast and Slow 378,Books,5500.00,3740.00
+P0379,Rich Dad Poor Dad 379,Books,9300.00,5778.00
+P0380,The Lean Startup 380,Books,8900.00,4317.00
+P0381,Atomic Habits 381,Books,9300.00,5089.00
+P0382,Thinking Fast and Slow 382,Books,9400.00,6708.00
+P0383,Atomic Habits 383,Books,400.00,194.00
+P0384,Rich Dad Poor Dad 384,Books,6700.00,3467.00
+P0385,The Psychology of Money 385,Books,7400.00,5227.00
+P0386,The Lean Startup 386,Books,2100.00,1162.00
+P0387,Atomic Habits 387,Books,2300.00,1143.00
+P0388,Atomic Habits 388,Books,7300.00,4222.00
+P0389,The Psychology of Money 389,Books,3100.00,2140.00
+P0390,The Lean Startup 390,Books,8400.00,4248.00
+P0391,Thinking Fast and Slow 391,books,3800.00,2419.00
+P0392,Rich Dad Poor Dad 392,Books,4300.00,2063.00
+P0393,The Lean Startup 393,Books,1600.00,781.00
+P0394,The Lean Startup 394,Books,1700.00,1190.00
+P0395,Rich Dad Poor Dad 395,Books,6800.00,5321.00
+P0396,Atomic Habits 396,Books,9200.00,7310.00
+P0397,Thinking Fast and Slow 397,Books,10000.00,6365.00
+P0398,Atomic Habits 398,Books,4500.00,2296.00
+P0399,The Psychology of Money 399,Books,2900.00,1569.00
+P0400,The Lean Startup 400,Books,8000.00,5940.00
+P0401,The Lean Startup 401,Books,3800.00,2422.00
+P0402,Atomic Habits 402,Books,1200.00,832.00
+P0403,Atomic Habits 403,Books,7000.00,5476.00
+P0404,Atomic Habits 404,Books,4000.00,2710.00
+P0405,Rich Dad Poor Dad 405,Books,1400.00,884.00
+P0406,Atomic Habits 406,Books,8000.00,4273.00
+P0407,Atomic Habits 407,Books,6100.00,4633.00
+P0408,The Lean Startup 408,Books,900.00,570.00
+P0409,Atomic Habits 409,Books,3400.00,1692.00
+P0410,The Lean Startup 410,books,5000.00,3716.00
+P0411,The Lean Startup 411,Books,2300.00,1547.00
+P0412,Atomic Habits 412,Books,4500.00,2690.00
+P0413,Rich Dad Poor Dad 413,Books,7400.00,4164.00
+P0414,The Lean Startup 414,Books,9900.00,5625.00
+P0415,Atomic Habits 415,Books,7800.00,5627.00
+P0416,Perfume Mist 416,beauty,8100.00,3731.00
+P0417,Hair Dryer 417,Beauty,7400.00,4980.00
+P0418,Vitamin C Serum 418,Beauty,2000.00,1567.00
+P0419,Vitamin C Serum 419,Beauty,9000.00,6090.00
+P0420,Vitamin C Serum 420,Beauty,7500.00,4963.00
+P0421,Perfume Mist 421,Beauty,3600.00,2098.00
+P0422,Vitamin C Serum 422,Beauty,5100.00,2812.00
+P0423,Hair Dryer 423,Beauty,900.00,661.00
+P0424,Moisturizer Cream 424,Beauty,5400.00,2973.00
+P0425,Moisturizer Cream 425,Beauty,900.00,460.00
+P0426,Hair Dryer 426,Beauty,7900.00,4424.00
+P0427,Beard Trimmer 427,beauty,4400.00,2020.00
+P0428,Moisturizer Cream 428,beauty,6700.00,5092.00
+P0429,Beard Trimmer 429,Beauty,3500.00,2018.00
+P0430,Moisturizer Cream 430,Beauty,1600.00,932.00
+P0431,Vitamin C Serum 431,Beauty,1600.00,871.00
+P0432,Sunscreen SPF 50 432,Beauty,3800.00,1775.00
+P0433,Hair Dryer 433,Beauty,7900.00,4593.00
+P0434,Vitamin C Serum 434,Beauty,500.00,307.00
+P0435,Beard Trimmer 435,Beauty,4200.00,3148.00
+P0436,Moisturizer Cream 436,Beauty,3600.00,2878.00
+P0437,Moisturizer Cream 437,Beauty,9500.00,7122.00
+P0438,Moisturizer Cream 438,Beauty,700.00,381.00
+P0439,Vitamin C Serum 439,Beauty,8700.00,4685.00
+P0440,Moisturizer Cream 440,Beauty,5600.00,3557.00
+P0441,Vitamin C Serum 441,Beauty,7400.00,5822.00
+P0442,Perfume Mist 442,Beauty,9500.00,5932.00
+P0443,Sunscreen SPF 50 443,Beauty,3800.00,2726.00
+P0444,Moisturizer Cream 444,Beauty,4100.00,2193.00
+P0445,Perfume Mist 445,beauty,7000.00,4667.00
+P0446,Hair Dryer 446,Beauty,5300.00,3582.00
+P0447,Perfume Mist 447,Beauty,4100.00,2073.00
+P0448,Sunscreen SPF 50 448,Beauty,7600.00,3767.00
+P0449,Perfume Mist 449,Beauty,5300.00,2782.00
+P0450,Hair Dryer 450,Beauty,2600.00,1590.00
+P0451,Vitamin C Serum 451,Beauty,3000.00,2381.00
+P0452,Beard Trimmer 452,Beauty,9500.00,5517.00
+P0453,Hair Dryer 453,Beauty,500.00,296.00
+P0454,Sunscreen SPF 50 454,Beauty,3800.00,2433.00
+P0455,Sunscreen SPF 50 455,Beauty,9600.00,7382.00
+P0456,Vitamin C Serum 456,Beauty,4800.00,2677.00
+P0457,Hair Dryer 457,Beauty,5200.00,4087.00
+P0458,Moisturizer Cream 458,Beauty,9200.00,6626.00
+P0459,Perfume Mist 459,Beauty,2500.00,1735.00
+P0460,Moisturizer Cream 460,Beauty,9800.00,5547.00
+P0461,Sunscreen SPF 50 461,Beauty,8300.00,3914.00
+P0462,Perfume Mist 462,Beauty,3000.00,2021.00
+P0463,Hair Dryer 463,Beauty,9200.00,4813.00
+P0464,Hair Dryer 464,Beauty,5300.00,3474.00
+P0465,Perfume Mist 465,Beauty,7300.00,5346.00
+P0466,Vitamin C Serum 466,Beauty,7100.00,4325.00
+P0467,Beard Trimmer 467,Beauty,7900.00,5060.00
+P0468,Moisturizer Cream 468,Beauty,2500.00,1205.00
+P0469,Perfume Mist 469,Beauty,2200.00,1302.00
+P0470,Hair Dryer 470,Beauty,500.00,296.00
+P0471,Vitamin C Serum 471,Beauty,9600.00,7405.00
+P0472,Moisturizer Cream 472,Beauty,5000.00,3933.00
+P0473,Beard Trimmer 473,Beauty,9600.00,7204.00
+P0474,Moisturizer Cream 474,Beauty,5300.00,2401.00
+P0475,Sunscreen SPF 50 475,Beauty,400.00,293.00
+P0476,Moisturizer Cream 476,Beauty,7800.00,3816.00
+P0477,Sunscreen SPF 50 477,Beauty,5300.00,2409.00
+P0478,Perfume Mist 478,Beauty,4800.00,3341.00
+P0479,Hair Dryer 479,Beauty,8200.00,5401.00
+P0480,Perfume Mist 480,Beauty,9200.00,6981.00
+P0481,Perfume Mist 481,Beauty,3700.00,2691.00
+P0482,Sunscreen SPF 50 482,Beauty,900.00,595.00
+P0483,Vitamin C Serum 483,Beauty,6400.00,4168.00
+P0484,Vitamin C Serum 484,Beauty,2300.00,1355.00
+P0485,Beard Trimmer 485,Beauty,400.00,200.00
+P0486,Beard Trimmer 486,Beauty,8200.00,4143.00
+P0487,Sunscreen SPF 50 487,Beauty,5100.00,2426.00
+P0488,Beard Trimmer 488,Beauty,3400.00,1621.00
+P0489,Hair Dryer 489,Beauty,7000.00,5250.00
+P0490,Hair Dryer 490,Beauty,5400.00,4208.00
+P0491,Vitamin C Serum 491,Beauty,6300.00,4551.00
+P0492,Hair Dryer 492,Beauty,9400.00,5640.00
+P0493,Perfume Mist 493,beauty,7000.00,3435.00
+P0494,Sunscreen SPF 50 494,Beauty,8500.00,6618.00
+P0495,Sunscreen SPF 50 495,Beauty,600.00,456.00
+P0496,Hair Dryer 496,Beauty,8900.00,4280.00
+P0497,Vitamin C Serum 497,Beauty,6900.00,3281.00
+P0498,Perfume Mist 498,Beauty,9500.00,6827.00

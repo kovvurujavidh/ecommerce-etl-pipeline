@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# MySQL client logs
+*.err
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
